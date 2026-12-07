@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Citizen Login | Smart Government</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style1.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">SG</div>
+
+            <div>
+                <h2>Smart Government</h2>
+                <p>Service Assistance System</p>
+            </div>
+        </div>
+
+        <a href="{{ url_for('register') }}" class="header-link">
+            Register
+        </a>
+    </header>
+
+    <!-- Login Section -->
+    <main class="login-container">
+
+        <div class="login-card">
+
+            <div class="login-icon">
+                <span>SG</span>
+            </div>
+
+            <h1>Citizen Login</h1>
+
+            <p class="subtitle">
+                Access your government services
+            </p>
+
+            {% if error %}
+                <div class="error-message">
+                    {{ error }}
+                </div>
+            {% endif %}
+
+            <!-- Login Form -->
+            <form action="{{ url_for('login') }}" method="POST">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                        autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                        autocomplete="current-password">
+
+                    <!-- Forgot Password -->
+                    <div class="forgot-password">
+                        <a href="{{ url_for('forgot_password') }}">
+                            Forgot Password?
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Security and Privacy Consent -->
+                <div class="privacy-consent">
+                    <input
+                        type="checkbox"
+                        id="privacy"
+                        name="privacy"
+                        required>
+
+                    <label for="privacy">
+                        I agree to the
+                        <a href="{{ url_for('privacy_policy') }}"
+                           target="_blank">
+                            Privacy Policy
+                        </a>
+                        and
+                        <a href="{{ url_for('security_policy') }}"
+                           target="_blank">
+                            Security Policy
+                        </a>.
+                    </label>
+                </div>
+
+                <button type="submit" class="login-button">
+                    Login to Your Account
+                </button>
+
+            </form>
+
+            <!-- Registration Link -->
+            <div class="register-text">
+                Don't have an account?
+                <a href="{{ url_for('register') }}">
+                    Register Here
+                </a>
+            </div>
+
+            <a href="/" class="home-link">
+                ← Back to Home
+            </a>
+
+            <!-- Security Note -->
+            <div class="security-note">
+                <span class="security-icon">🔒</span>
+                <p>
+                    Your personal information is protected.
+                    We use secure practices to help safeguard
+                    your account and data.
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Smart Government Service Assistance System
+        </p>
+
+        <p>
+            Connecting citizens with government services
+        </p>
+
+        <div class="footer-links">
+            <a href="{{ url_for('privacy_policy') }}">
+                Privacy Policy
+            </a>
+
+            <span>|</span>
+
+            <a href="{{ url_for('security_policy') }}">
+                Security Policy
+            </a>
+        </div>
+
+    </footer>
+
+</body>
+</html>

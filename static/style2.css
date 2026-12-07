@@ -1,0 +1,181 @@
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 15px;
+    color: #dbeafe;
+}
+
+/* =========================
+   REGISTRATION CARD
+========================= */
+
+main {
+    background: #ffffff;
+    width: 90%;
+    max-width: 450px;
+    margin: 45px auto;
+    padding: 40px 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Registration Heading */
+
+main h2 {
+    font-size: 27px;
+    color: #123b70;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Input Fields */
+
+input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #ffffff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+/* =========================
+   REGISTER BUTTON
+========================= */
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #123b70;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #0b2b53;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(18, 59, 112, 0.2);
+}
+
+/* =========================
+   LOGIN TEXT
+========================= */
+
+main p {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Links */
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #123b70;
+    text-decoration: underline;
+}
+
+/* Back to Home */
+
+main > a {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        margin: 30px auto;
+        padding: 30px 22px;
+    }
+
+    main h2 {
+        font-size: 23px;
+    }
+
+    input {
+        padding: 13px;
+    }
+}
